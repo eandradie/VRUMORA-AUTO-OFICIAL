@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" width="1280" height="280" role="img" aria-label="VRUMORA AUTO">
+  <title>VRUMORA AUTO - horizontal, fundo escuro</title>
+  <g transform="translate(10,10)">
+    <rect width="120" height="120" rx="26" fill="#1F2228"/>
+    <polygon points="22,26 45,26 60,68 75,26 98,26 72,86 48,86" fill="#FFFFFF"/>
+    <polygon points="30,98 94,98 88,106 24,106" fill="#FF5A1F"/>
+  </g>
+  <text x="152" y="82" font-family="'Archivo Black','Arial Black',Arial,sans-serif" font-size="64" fill="#FFFFFF" letter-spacing="1">VRUMORA</text>
+  <text x="156" y="118" font-family="'Archivo Black','Arial Black',Arial,sans-serif" font-size="28" fill="#FF5A1F" letter-spacing="14">AUTO</text>
+</svg>

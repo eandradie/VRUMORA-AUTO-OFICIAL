@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" role="img" aria-label="VRUMORA AUTO - símbolo">
+  <title>VRUMORA AUTO - símbolo</title>
+  <rect width="120" height="120" rx="26" fill="#15171B"/>
+  <!-- V -->
+  <polygon points="22,26 45,26 60,68 75,26 98,26 72,86 48,86" fill="#FFFFFF"/>
+  <!-- faixa de velocidade -->
+  <polygon points="30,98 94,98 88,106 24,106" fill="#FF5A1F"/>
+  <polygon points="58,26 62,26 68,42 52,42" fill="#FF5A1F" opacity="0"/>
+</svg>

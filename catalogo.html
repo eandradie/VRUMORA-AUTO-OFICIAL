@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catálogo | VRUMORA AUTO</title>
+<meta name="description" content="Catálogo de acessórios automotivos com filtro por categoria e busca.">
+<meta name="theme-color" content="#15171B">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="Catálogo | VRUMORA AUTO"><meta property="og:description" content="Catálogo de acessórios automotivos com filtro por categoria e busca."><meta property="og:image" content="img/banner-site-1920x600.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Fira+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body data-page="catalogo">
+<div id="site-header"></div>
+<noscript><div class="wrap"><p class="notice">Este site precisa de JavaScript para exibir o catálogo.</p></div></noscript>
+<main id="main">
+<div class="wrap"><section class="section"><h1>Catálogo</h1>
+<form id="cform" class="bar" role="search"><label class="sr" for="cq">Buscar no catálogo</label><input id="cq" type="search" placeholder="Buscar no catálogo" style="flex:1;min-width:180px">
+<label class="sr" for="ord">Ordenar</label><select id="ord"><option value="padrao">Seleção VRUMORA</option><option value="az">Nome (A–Z)</option></select></form>
+<div class="filters" id="filters" role="group" aria-label="Filtrar por categoria"></div>
+<p id="count" class="sub" aria-live="polite"></p>
+<div class="grid g4" id="list"></div></section></div>
+</main>
+<div id="site-footer"></div>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
